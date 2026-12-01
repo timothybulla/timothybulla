@@ -1,7 +1,7 @@
 ```
 # [Your Name] | Defensive Cybersecurity &amp; SOC Operations
 **Focus:** Blue Team Operations • Municipal Infrastructure Protection • Incident Triage
-📍 Raleigh–Durham / Wake County, NC • 🔗 [LinkedIn](https://linkedin.com/in/yourprofile) • ✉️ [your.email@example.com]
+📍 Raleigh–Durham / Wake County, NC • 🔗 [LinkedIn](https://linkedin.com/in/timothybulla) • ✉️ [TimothyBulla@gmail.com]
 
 ---
 
