@@ -1,5 +1,5 @@
 ```
-# [Your Name] | Defensive Cybersecurity &amp; SOC Operations
+# [Timothy Bulla] | Defensive Cybersecurity &amp; SOC Operations
 **Focus:** Blue Team Operations • Municipal Infrastructure Protection • Incident Triage
 📍 Raleigh–Durham / Wake County, NC • 🔗 [LinkedIn](https://linkedin.com/in/timothybulla) • ✉️ [TimothyBulla@gmail.com]
 
